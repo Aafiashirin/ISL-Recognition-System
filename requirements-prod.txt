@@ -1,0 +1,18 @@
+# Production runtime dependencies for Render / Linux Docker container.
+# Versions are pinned to match the locally trained Keras & scikit-learn models.
+numpy==1.26.4
+protobuf==4.25.9
+opencv-python-headless==4.11.0.86
+mediapipe==0.10.21
+tensorflow-cpu==2.17.1
+keras==3.12.4
+scikit-learn==1.7.2
+joblib==1.6.0
+Pillow==12.3.0
+scipy==1.15.3
+
+# FastAPI web server
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+pydantic==2.14.4

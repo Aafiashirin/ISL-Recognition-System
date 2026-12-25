@@ -1,0 +1,48 @@
+# Python virtual environment & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Exclude massive raw datasets (2.1+ GB) and downloads from GitHub
+data/raw/
+data/processed/*.npz
+*.zip
+*.tar
+*.tar.gz
+*.part
+
+# Explicitly keep trained models, 34 Gesture Library images & metadata in Git
+!models/
+!models/**
+!data/library/
+!data/library/**
+!data/ATTRIBUTIONS.md
+!data/dataset_manifest.json
+!data/processed/
+!data/processed/dataset_stats.json
+
+# Frontend node_modules and caches
+frontend/node_modules/
+frontend/.vite/
+frontend/npm-debug.log*
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Logs, temporary & OS/IDE files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

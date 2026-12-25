@@ -1,0 +1,42 @@
+# Python virtual environment & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Raw training datasets (2.1+ GB) and large intermediate archives
+data/raw/
+data/processed/*.npz
+*.zip
+*.tar
+*.tar.gz
+*.part
+
+# Training / acquisition scripts not needed in production runtime
+scripts/
+start.bat
+
+# Frontend dev dependencies & local build artifacts (rebuilt in Stage 1)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Git, IDE, OS & secrets
+.git/
+.gitignore
+.env
+.env.*
+.vscode/
+.idea/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+README.md
+render.yaml
